@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>かつログ プライバシーポリシー</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f3f5f2;
+      color: #26332b;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+      font-size: 16px;
+      line-height: 1.9;
+      overflow-wrap: anywhere;
+    }
+    main {
+      width: min(100% - 32px, 760px);
+      margin: 32px auto;
+      padding: clamp(20px, 5vw, 48px);
+      background: #fff;
+      border: 1px solid #dce3dc;
+      border-radius: 12px;
+    }
+    h1 { margin: 0 0 28px; font-size: clamp(1.5rem, 5vw, 2rem); line-height: 1.5; }
+    h2 {
+      margin: 36px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #dce3dc;
+      font-size: 1.15rem;
+      line-height: 1.6;
+    }
+    p { margin: 0 0 16px; }
+    ul { margin: 0 0 18px; padding-left: 1.5em; }
+    li + li { margin-top: 6px; }
+    dl { margin: 0; }
+    .details { padding: 16px; background: #f5f7f4; border-radius: 8px; }
+    .details div { display: grid; grid-template-columns: 9em 1fr; gap: 8px; }
+    dt { font-weight: 600; }
+    dd { margin: 0; min-height: 1.9em; }
+    a { color: #275d43; text-decoration: underline; text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid #275d43; outline-offset: 4px; }
+    @media (max-width: 480px) {
+      main { margin: 16px auto; }
+      .details div { grid-template-columns: 1fr; gap: 0; }
+    }
+    @media print {
+      body { background: #fff; color: #000; }
+      main { width: 100%; margin: 0; padding: 0; border: 0; }
+      h2 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>かつログ プライバシーポリシー</h1>
+    <dl class="details">
+      <div><dt>運営ブランド：</dt><dd>かつログ運営（KatsuLog）</dd></div>
+      <div><dt>法的運営主体：</dt><dd><!-- 氏名・必要な表示方法を確定後に入力 --></dd></div>
+      <div><dt>お問い合わせ先：</dt><dd><a href="mailto:katsulog.app@gmail.com">katsulog.app@gmail.com</a></dd></div>
+      <div><dt>施行日：</dt><dd><!-- 正式公開・適用日を入力。自動で今日の日付を入れない --></dd></div>
+      <div><dt>最終更新日：</dt><dd><!-- 初回公開時は正式公開日、以後は実際の改定日を入力 --></dd></div>
+    </dl>
+    <section aria-labelledby="section-1">
+      <h2 id="section-1">1. 対象と目的</h2>
+      <p>本ポリシーは、iPhoneアプリ「かつログ」（以下「本アプリ」）における情報の取扱いを説明します。本アプリは、日々の活動、気分・調子、睡眠、歩数などを記録・表示し、生活の振返りを支援します。診断や治療判断のためのアプリではありません。</p>
+    </section>
+    <section aria-labelledby="section-2">
+      <h2 id="section-2">2. 本アプリが取り扱う情報</h2>
+      <p>本アプリは、利用者の入力や操作に応じて、次の情報を取り扱います。</p>
+      <ul>
+        <li>活動内容・日時、気分・調子、メモ</li>
+        <li>睡眠日時・睡眠時間、中途覚醒などの入力情報、過去形式で保存された記録</li>
+        <li>瞑想メニューの利用日時・実利用時間</li>
+        <li>通知時刻、表示・ロックなどの設定、育成機能の進行状態</li>
+        <li>利用者が許可した場合に、AppleのHealthKitから読み取る日別歩数</li>
+      </ul>
+      <p>これらは、記録の入力・表示・集計・振返り、アプリ内の分析や提案、通知、育成、ととのえる機能、利用者が選ぶファイル出力・バックアップに利用します。</p>
+    </section>
+    <section aria-labelledby="section-3">
+      <h2 id="section-3">3. 保存場所と外部への送信</h2>
+      <p>記録は主に端末内のSwiftDataに、メモ・設定・瞑想履歴などは端末内のUserDefaultsに保存します。読み取った歩数はアプリ内で表示・集計に使用します。</p>
+      <p>現在の本アプリには、記録や健康情報を運営者のサーバーへ自動送信する機能、広告や第三者の行動解析SDK、広告目的の追跡機能を設けていません。分析はアプリ内で行います。音声ガイドは同梱音声を再生するもので、利用者の声の録音やクラウド音声生成は行いません。</p>
+      <p>ただし、利用者がファイルを保存・共有した場合や外部サイトを開いた場合、情報の取扱いは選択先のサービスにも依存します。また、端末やiCloudのバックアップ、Appleの診断情報・TestFlightのフィードバック等は、利用者の設定やAppleの規約に従います。「データが端末外へ一切出ない」ことを保証するものではありません。</p>
+    </section>
+    <section aria-labelledby="section-4">
+      <h2 id="section-4">4. HealthKitの歩数</h2>
+      <p>本アプリは利用者の許可に基づき、HealthKitから歩数を読み取り、日別表示や生活の振返りに使用します。HealthKitへデータを書き込んだり、HealthKit内の原本を削除したりしません。睡眠の案内・集計は本アプリへ入力された情報を用い、HealthKitから睡眠情報を取得する機能ではありません。</p>
+      <p>歩数を広告・マーケティングやデータ販売に使用せず、運営者サーバーへ自動送信しません。アクセス許可は、端末のヘルスケアまたはプライバシー設定からいつでも変更できます。本アプリ内の記録削除は、Appleのヘルスケアに保存されている歩数の削除とは別です。</p>
+    </section>
+    <section aria-labelledby="section-5">
+      <h2 id="section-5">5. PDF・CSVの保存と共有</h2>
+      <p>利用者は、本アプリの操作によりPDFやCSVを作成し、Filesや共有先へ保存できます。出力内容には活動・調子・メモ・睡眠などの情報が含まれる場合があります。保存先としてiCloud Drive、メール、他のサービスを選んだ場合、そのサービスへファイルが渡ります。</p>
+      <p>出力したファイルの保管・共有範囲は利用者が管理してください。本アプリ内の記録を削除しても、外部へ保存・送信したファイルは削除されません。</p>
+    </section>
+    <section aria-labelledby="section-6">
+      <h2 id="section-6">6. バックアップと復元</h2>
+      <p>本アプリが現在作成する<strong>形式4のバックアップは保全用</strong>です。記録・旧形式の保存値・設定・メモ・瞑想履歴など、アプリ内の保存情報を幅広く含むことがあります。HealthKitの原本や外部サービスのデータを丸ごと保存するものではありません。</p>
+      <p><strong>形式4は、現在の通常の復元画面では復元できません。通常の復元画面が受け付けるのは形式3です。</strong> PDF・CSVも復元用バックアップではありません。</p>
+      <p>出力するバックアップファイルは暗号化されていません。他の人が閲覧できる場所への保存や、不必要な共有を避け、安全な場所で保管してください。バックアップを削除したい場合は、保存した場所から削除してください。</p>
+    </section>
+    <section aria-labelledby="section-7">
+      <h2 id="section-7">7. 記録の削除と保持</h2>
+      <p>本アプリの「すべての記録を削除」は、活動・日別記録・睡眠を対象とする操作です。メモ、瞑想履歴、設定・育成状態、互換性のため保持された旧情報、復元用の候補・過去の世代、HealthKitの原本、外部へ保存したファイルをすべて消去する機能ではありません。</p>
+      <p>保存情報を一定期間後に自動で消去する機能は設けていません。アプリの削除、外部ファイルや端末バックアップの削除・管理は、それぞれの端末設定や保存先で行ってください。</p>
+    </section>
+    <section aria-labelledby="section-8">
+      <h2 id="section-8">8. 通知・画面ロック</h2>
+      <p>通知は利用者の設定に応じて端末の通知機能を使用します。通知の許可はOSの設定から変更できます。Face ID等によるロックは本アプリの画面へのアクセスを制御する機能で、書き出したファイルの暗号化を行う機能ではありません。</p>
+    </section>
+    <section aria-labelledby="section-9">
+      <h2 id="section-9">9. 外部リンクとお問い合わせ</h2>
+      <p>本アプリには、音声・音源の提供元やライセンス等を確認するための外部リンクがあります。外部サイトを開いた後の情報の取扱いは、そのサイトのポリシーも確認してください。本ポリシーを掲載するWebページでも、ホスティング事業者がセキュリティ等の目的でIPアドレスなどのアクセス情報を取り扱う場合があります。Webページの提供事業者のプライバシーポリシーもご確認ください。</p>
+      <p>お問い合わせ時に記録・画面画像・バックアップ等を送る場合は、必要な情報だけを選び、不要な個人情報を含めないようにしてください。</p>
+      <p>お問い合わせに伴い受け取る情報の利用目的：問い合わせへの回答および必要な連絡に限定します。</p>
+      <p>利用する受付サービス：</p>
+      <p>保管期間：対応終了後90日を目安に、月1回削除対象を確認し、原則として対応終了後4カ月以内に削除します。ただし、法令上の保存義務など、正当な理由がある場合は例外とします。</p>
+      <p>削除方法：メール本文、添付ファイルおよびゴミ箱内の関連情報を削除対象とします。</p>
+    </section>
+    <section aria-labelledby="section-10">
+      <h2 id="section-10">10. 変更と連絡先</h2>
+      <p>本ポリシーを変更した場合は、更新日と変更後の内容を公開します。お問い合わせは冒頭の連絡先までお願いします。</p>
+    </section>
+  </main>
+</body>
+</html>
